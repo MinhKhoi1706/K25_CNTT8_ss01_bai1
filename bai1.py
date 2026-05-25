@@ -1,0 +1,23 @@
+patient_name = input("Nhập tên bệnh nhân: ")
+gender = input("Nhập giới tính: ")
+birth_year = int(input("Nhập năm sinh: "))
+phone_number = input("Nhập số điện thoại: ")
+email = input("Nhập email: ")
+symptom = input("Nhập triệu chứng ban đầu: ")
+medical_fee = float(input("Nhập chi phí khám: "))
+random_number = int(input("nhập 3 số ngẫu nhiên: d"))
+patient_id = "BN" + str(birth_year) + str(random_number)
+
+print("\n----------------------")
+print("     THẺ BỆNH NHÂN")
+print("----------------------")
+
+print("Mã BN       :", patient_id)
+
+print("Tên         :", patient_name, f"({type(patient_name).__name__})")
+print("Giới tính   :", gender, f"({type(gender).__name__})")
+print("Năm sinh    :", birth_year, f"({type(birth_year).__name__})")
+print("Điện thoại  :", phone_number, f"({type(phone_number).__name__})")
+print("Email       :", email, f"({type(email).__name__})")
+print("Triệu chứng :", symptom, f"({type(symptom).__name__})")
+print("Chi phí     :", medical_fee, "VND", f"({type(medical_fee).__name__})")
